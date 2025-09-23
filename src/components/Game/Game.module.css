@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 .status {
     margin-bottom: 10px;
   }
@@ -9,7 +10,15 @@
     align-items: center;
     justify-content: center;
 
+    width: 500px;
+    height: 500px;
+    background-color: #4A6C6F;
+    border-radius: 15px;
 
+    font-size:30px;
+    font-family: 'inter',sans-serif;
+
+    color:white;
 }
 
 .gameinfo {
@@ -17,9 +26,6 @@
     border-radius: 15px;
 }
 
-div{
-    max-width: 300px;
-    background-color: #4A6C6F;
-}
+
 
   
