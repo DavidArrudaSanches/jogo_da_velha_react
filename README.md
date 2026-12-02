@@ -1,16 +1,22 @@
-# Jogo da Velha
+# Jogo da Velha em React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Jogo da velha para duas pessoas, feito em **React** com **Vite** seguindo o tutorial oficial do React (react.dev).
+O jogo mostra de quem é a vez, avisa quem venceu e guarda o histórico de jogadas, com botões para voltar a qualquer jogada.
 
-Currently, two official plugins are available:
+## O que pratiquei
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Componentes (`Game`, `Board`, `Square`) e props
+- Estado com `useState`, guardado no componente pai
+- Histórico de jogadas sem alterar o estado anterior (imutabilidade)
+- Estilos com CSS Modules
 
-## React Compiler
+## Como rodar
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React · Vite · JavaScript · CSS Modules
